@@ -20,7 +20,7 @@ const projects: Project[] = [
 		description: 'Chat app with automatic translation into the recipient\'s preferred language. Integrated tone detection and emoji reactions for nuanced communication.',
 		image: '/rosetta_both.png',
 		tags: ['React', 'TypeScript', 'Google Gemini API'],
-		github: 'https://github.com/nejaatapattu/summit',
+		github: 'https://github.com/nejaatapattu/RosettaPhoneApp',
 		website: 'https://sites.google.com/view/ui-project1-team1?usp=sharing',
 		
 	},
