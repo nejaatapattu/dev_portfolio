@@ -21,7 +21,7 @@ const projects: Project[] = [
 		image: '/rosetta_both.png',
 		tags: ['React', 'TypeScript', 'Google Gemini API'],
 		github: 'https://github.com/nejaatapattu/RosettaPhoneApp',
-		website: 'https://sites.google.com/view/ui-project1-team1?usp=sharing',
+		website: 'https://rosetta-phone-app.vercel.app',
 		
 	},
 	{
